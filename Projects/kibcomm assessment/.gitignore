@@ -1,0 +1,24 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# Uploads / temp data
+uploads/
+tmp/
+
+# Docker
+docker-compose.override.yml
+docker-compose.dev.yml
+
+# OS / IDE
+.DS_Store
+.vscode/
